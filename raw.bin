@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kartu Rahasia untuk Abang 💌</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #1a0033, #003366);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        text-align: center;
+        overflow: hidden;
+    }
+    .container {
+        position: relative;
+        z-index: 2;
+    }
+    h1 {
+        font-size: 2em;
+        margin-bottom: 20px;
+        color: #ffb6ff;
+    }
+    button {
+        background-color: #b366ff;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 1em;
+        transition: all 0.3s ease;
+    }
+    button:hover {
+        background-color: #d699ff;
+        transform: scale(1.05);
+    }
+    #message {
+        display: none;
+        margin-top: 30px;
+        max-width: 600px;
+        line-height: 1.7;
+        animation: fadeIn 1.5s ease;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    }
+    img {
+        width: 120px;
+        height: auto;
+        border-radius: 50%;
+        margin-bottom: 15px;
+        box-shadow: 0 0 15px rgba(255,255,255,0.5);
+    }
+    iframe {
+        margin-top: 25px;
+        border-radius: 15px;
+    }
+    .doodle {
+        position: absolute;
+        font-size: 1.8em;
+        animation: float 6s ease-in-out infinite;
+        opacity: 0.8;
+    }
+    .doodle:nth-child(1) { left: 10%; top: 10%; animation-delay: 0s; }
+    .doodle:nth-child(2) { left: 80%; top: 20%; animation-delay: 2s; }
+    .doodle:nth-child(3) { left: 40%; top: 80%; animation-delay: 4s; }
+    @keyframes float {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+        100% { transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+    <div class="doodle">💜</div>
+    <div class="doodle">🌙</div>
+    <div class="doodle">✨</div>
+    <div class="container">
+        <img src="https://files.oaiusercontent.com/file-DiLVQLU4s6YqIXrbXByIUa" alt="Cute Doodle">
+        <h1>Hai Abang 💌</h1>
+        <button onclick="showMessage()">Klik untuk baca pesan rahasia 💫</button>
+        <div id="message">
+            <p>Thank you for coming into my life — seriously, I didn’t see it coming. Dari sekian banyak orang yang cuma numpang lewat, abang yang malah tinggal. Abang datang pelan, tapi entah gimana, kehadiran abang berubah jadi sesuatu yang aku cari setiap hari. Somehow, everything feels softer since then. Abang make ordinary days feel like poetry — calm, warm, and quietly beautiful.</p>
+            <p>Aku masih belum nemu cara yang cukup buat bilang makasih atas semua hal kecil yang abang lakuin. Kayak gimana abang dengerin aku tanpa nge-judge, gimana abang bisa bikin aku ketawa dan rayain hal kecil buat aku, gimana abang bisa muncul di waktu yang pas — nggak lebih cepat, nggak juga terlambat. Abang selalu tahu cara buat aku ngerasa tenang, bahkan tanpa ngomong banyak.</p>
+            <p>Kadang aku mikir, mungkin hidup emang punya cara aneh buat ngenalin dua orang. Tapi aku bersyukur, karena salah satu caranya adalah ngenalin aku ke abang. You became one of the safest places I’ve ever known, just by being yourself.</p>
+            <p>Aku nggak minta apa-apa yang besar dari abang, cuma pengen abang tahu kalau kehadiran abang aja udah berarti banyak. Abang bikin aku belajar bahwa cinta nggak selalu tentang drama besar atau kata-kata manis — kadang cuma tentang seseorang yang tetap ada, tanpa banyak alasan, tanpa janji berlebihan.</p>
+            <p>And I still don’t know what the future holds, but I do know this — meeting you changed something in me. The way I see love, trust, and home. And for that, abang, I’m endlessly grateful. Every single day!</p>
+        </div>
+        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3XHiujhh7sB8tTCwtI6YEI?utm_source=generator" width="300" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    </div>
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+</body>
+</html>
